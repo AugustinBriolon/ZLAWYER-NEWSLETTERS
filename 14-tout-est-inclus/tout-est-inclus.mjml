@@ -1,20 +1,20 @@
 <mjml lang="fr" dir="ltr">
   <mj-head>
     <mj-attributes>
-      <mj-all font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" color="#394454" />
-      <mj-text font-size="16px" line-height="25px" padding="0" align="center" />
+      <mj-all font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" color="#2B3442" />
+      <mj-text font-size="16px" line-height="25px" padding="0" align="left" />
       <mj-section padding="0" />
       <mj-column padding="0" width="100%" />
       <mj-button
         background-color="#ED630F"
         color="#ffffff"
-        border-radius="6px"
-        font-size="15px"
+        border-radius="0"
+        font-size="16px"
         font-weight="700"
         line-height="20px"
-        inner-padding="15px 30px"
+        inner-padding="16px 28px"
         padding="0"
-        align="center"
+        align="left"
       />
       <mj-image padding="0" />
     </mj-attributes>
@@ -41,47 +41,49 @@
     </mj-raw>
 
     <mj-style>
-      [data-ogsc] .zl-txt { color: inherit !important; } a { text-decoration: none !important; }
-      a.zl-link { color: #ED630F !important; text-decoration: underline !important; }
-      a.zl-link-light { color: #ffffff !important; text-decoration: underline !important; } .zl-btn
-      a, .zl-btn a span { color: #ffffff !important; } @media only screen and (max-width: 480px) {
-      .zl-stack, .zl-stack tbody, .zl-stack tr { display: block !important; width: 100% !important;
-      } .zl-stack td.zl-cell { display: block !important; width: 100% !important; box-sizing:
-      border-box !important; } .zl-stack td.zl-gap { display: block !important; width: 100%
-      !important; height: 12px !important; } .zl-hero-title div { font-size: 30px !important;
-      line-height: 36px !important; } .zl-pad > table > tbody > tr > td { padding-left: 20px
-      !important; padding-right: 20px !important; } }
+      a { text-decoration: none !important; } a.zl-link { text-decoration: underline !important; }
+      .zl-btn a, .zl-btn a span { color: #ffffff !important; } @media only screen and (max-width:
+      480px) { .zl-stack, .zl-stack tbody, .zl-stack tr { display: block !important; width: 100%
+      !important; } .zl-stack td.zl-cell { display: block !important; width: 100% !important;
+      box-sizing: border-box !important; } .zl-stack td.zl-gap0 { display: none !important; }
+      .zl-stack td.zl-nb { border-top: 0 !important; padding-top: 0 !important; } .zl-stack
+      td.zl-num { padding-bottom: 6px !important; } .zl-hero div { font-size: 36px !important;
+      line-height: 40px !important; } .zl-big div { font-size: 60px !important; line-height: 60px
+      !important; } .zl-pad > table > tbody > tr > td { padding-left: 20px !important;
+      padding-right: 20px !important; } }
     </mj-style>
   </mj-head>
 
-  <mj-body background-color="#EEF1F5" width="600px">
-    <mj-section background-color="#ED630F" padding="0"
-      ><mj-column width="100%"><mj-spacer height="6px" /></mj-column
-    ></mj-section>
-    <mj-section background-color="#ffffff" padding="22px 24px 18px">
-      <mj-column width="100%">
-        <mj-text padding="0" align="center" css-class="zl-txt">
-          <table
+  <mj-body background-color="#E9E6E1" width="600px">
+    <mj-section background-color="#ffffff" padding="20px 32px" css-class="zl-pad"
+      ><mj-column width="100%"
+        ><mj-text padding="0"
+          ><table
             border="0"
             cellpadding="0"
             cellspacing="0"
+            width="100%"
             role="presentation"
-            align="center"
-            style="border-collapse: collapse; margin: 0 auto"
+            style="
+              border-collapse: collapse;
+              mso-table-lspace: 0pt;
+              mso-table-rspace: 0pt;
+              width: 100%;
+            "
           >
             <tr>
               <td
-                width="26"
+                width="24"
                 valign="middle"
-                style="width: 26px; vertical-align: middle; padding: 0"
+                style="width: 24px; vertical-align: middle; padding: 0"
               >
                 <a href="https://www.zlawyer.fr/logiciel-avocats/"
                   ><img
                     src="https://www.zlawyer.fr/logiciel-avocats/images/logos/zeleLogo.png"
                     alt=""
-                    width="26"
-                    height="32"
-                    style="display: block; border: 0; outline: none; width: 26px; height: 32px"
+                    width="24"
+                    height="30"
+                    style="display: block; border: 0; outline: none; width: 24px; height: 30px"
                 /></a>
               </td>
               <td
@@ -90,8 +92,8 @@
                   vertical-align: middle;
                   padding: 0 0 0 8px;
                   font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                  font-size: 24px;
-                  line-height: 32px;
+                  font-size: 22px;
+                  line-height: 30px;
                   mso-line-height-rule: exactly;
                   color: #222e3e;
                   font-weight: 700;
@@ -104,44 +106,48 @@
                   >zLawyer</a
                 >
               </td>
+              <td
+                valign="middle"
+                style="
+                  vertical-align: middle;
+                  padding: 0;
+                  font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
+                  font-size: 12px;
+                  line-height: 16px;
+                  mso-line-height-rule: exactly;
+                  color: #5e6a7b;
+                  font-weight: 400;
+                  text-align: right;
+                "
+              >
+                Le logiciel de gestion<br />dédié aux avocats
+              </td>
             </tr>
-          </table>
-        </mj-text>
-        <mj-text
-          padding="10px 0 0"
-          font-size="11px"
-          line-height="16px"
-          color="#5E6A7B"
-          font-weight="700"
-          align="center"
-          css-class="zl-txt"
-          letter-spacing="1.5px"
-          >LE LOGICIEL DE GESTION DÉDIÉ AUX AVOCATS</mj-text
-        >
-      </mj-column>
-    </mj-section>
-    <mj-section background-color="#222E3E" padding="48px 36px 44px" css-class="zl-pad"
+          </table></mj-text
+        ></mj-column
+      ></mj-section
+    >
+    <mj-section background-color="#222E3E" padding="52px 32px 48px" css-class="zl-pad"
       ><mj-column width="100%"
         ><mj-text
-          padding="0 0 16px"
-          font-size="12px"
-          line-height="16px"
+          padding="0 0 14px"
+          font-size="15px"
+          line-height="22px"
           color="#ED630F"
           font-weight="700"
-          align="center"
-          css-class="zl-txt"
-          letter-spacing="2px"
-          >UNE AUTRE VISION DU LOGICIEL DE GESTION</mj-text
-        ><mj-text padding="0" align="center" css-class="zl-txt zl-hero-title"
+          align="left"
+          >Une autre vision du logiciel de gestion</mj-text
+        ><mj-text padding="0" css-class="zl-hero"
           ><div
             style="
               font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-              font-size: 40px;
-              line-height: 46px;
+              font-size: 46px;
+              line-height: 50px;
               mso-line-height-rule: exactly;
               color: #ffffff;
               font-weight: 800;
-              text-align: center;
+              text-align: left;
+              letter-spacing: -1px;
             "
           >
             Tout est inclus.
@@ -149,57 +155,54 @@
           <div
             style="
               font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-              font-size: 40px;
-              line-height: 46px;
+              font-size: 46px;
+              line-height: 50px;
               mso-line-height-rule: exactly;
               color: #ed630f;
               font-weight: 800;
-              text-align: center;
+              text-align: left;
+              letter-spacing: -1px;
             "
           >
             Même votre liberté.
           </div></mj-text
         ><mj-text
-          padding="18px 0 0"
-          font-size="17px"
-          line-height="26px"
-          color="#D9DEE6"
+          padding="20px 0 0"
+          font-size="18px"
+          line-height="28px"
+          color="#C8CFD9"
           font-weight="400"
-          align="center"
-          css-class="zl-txt"
+          align="left"
           >Un logiciel complet. Un tarif qui n’augmente pas. Une équipe à vos côtés. Et la liberté
           de rester par choix.</mj-text
         ><mj-button
           href="https://www.zlawyer.fr/logiciel-avocats/"
-          background-color="#ED630F"
-          color="#ffffff"
           padding="28px 0 0"
           css-class="zl-btn"
           >Découvrir zLawyer&nbsp;&rarr;</mj-button
         ></mj-column
       ></mj-section
     >
-    <mj-section background-color="#ED630F" padding="28px 24px 24px">
+    <mj-section background-color="#ED630F" padding="32px 32px 28px" css-class="zl-pad">
       <mj-column width="100%">
         <mj-image
           src="https://raw.githubusercontent.com/AugustinBriolon/ZLAWYER-NEWSLETTERS/main/assets/tout-est-inclus-hero.jpg"
           alt="Interface zLawyer sur ordinateur et smartphone"
-          width="552px"
+          width="536px"
           href="https://www.zlawyer.fr/logiciel-avocats/"
-          css-class="zl-txt"
         />
       </mj-column>
     </mj-section>
-    <mj-section background-color="#ffffff" padding="44px 24px 40px" css-class="zl-pad"
+    <mj-section background-color="#ffffff" padding="52px 32px 52px" css-class="zl-pad"
       ><mj-column width="100%"
         ><mj-text
-          padding="0 0 14px"
-          font-size="26px"
-          line-height="33px"
+          padding="0 0 12px"
+          font-size="30px"
+          line-height="36px"
           color="#222E3E"
-          font-weight="700"
-          align="center"
-          css-class="zl-txt"
+          font-weight="800"
+          align="left"
+          letter-spacing="-0.3px"
           >Et si changer de logiciel devenait enfin simple&nbsp;?</mj-text
         ><mj-text
           padding="0 0 28px"
@@ -207,12 +210,11 @@
           line-height="25px"
           color="#5E6A7B"
           font-weight="400"
-          align="center"
-          css-class="zl-txt"
+          align="left"
           >Choisir son logiciel de gestion, c’est aussi choisir un partenaire sur lequel compter au
           quotidien. Chez zLawyer, nous avons pris
           <strong style="color: #222e3e">quatre engagements</strong> pour votre cabinet.</mj-text
-        ><mj-text padding="0" css-class="zl-txt"
+        ><mj-text padding="0"
           ><table
             class="zl-stack"
             border="0"
@@ -230,14 +232,34 @@
             <tr>
               <td
                 class="zl-cell"
-                width="270"
+                width="172"
                 valign="top"
-                bgcolor="#FFF1E6"
                 style="
-                  width: 270px;
+                  width: 172px;
                   vertical-align: top;
-                  background-color: #fff1e6;
-                  padding: 20px 18px;
+                  border-top: 1px solid #222e3e;
+                  padding: 16px 0 18px;
+                  font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
+                  font-size: 32px;
+                  line-height: 36px;
+                  mso-line-height-rule: exactly;
+                  color: #ed630f;
+                  font-weight: 800;
+                  text-align: left;
+                  letter-spacing: -0.5px;
+                "
+              >
+                48&nbsp;h
+              </td>
+              <td
+                class="zl-cell zl-nb"
+                width="364"
+                valign="top"
+                style="
+                  width: 364px;
+                  vertical-align: top;
+                  border-top: 1px solid #222e3e;
+                  padding: 18px 0 20px;
                 "
               >
                 <table
@@ -257,28 +279,12 @@
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 30px;
-                        line-height: 36px;
-                        mso-line-height-rule: exactly;
-                        color: #ed630f;
-                        font-weight: 700;
-                        text-align: left;
-                      "
-                    >
-                      48&nbsp;h
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 16px;
-                        line-height: 22px;
+                        font-size: 17px;
+                        line-height: 24px;
                         mso-line-height-rule: exactly;
                         color: #222e3e;
                         font-weight: 700;
                         text-align: left;
-                        padding-top: 8px;
                       "
                     >
                       Vos données reprises gratuitement.
@@ -288,13 +294,13 @@
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 14px;
-                        line-height: 21px;
+                        font-size: 15px;
+                        line-height: 23px;
                         mso-line-height-rule: exactly;
                         color: #5e6a7b;
                         font-weight: 400;
                         text-align: left;
-                        padding-top: 6px;
+                        padding-top: 4px;
                       "
                     >
                       Nous intégrons les données de votre logiciel actuel, sans frais de migration.
@@ -303,19 +309,53 @@
                   </tr>
                 </table>
               </td>
-              <td class="zl-gap" width="12" style="width: 12px; font-size: 0; line-height: 0">
-                &nbsp;
-              </td>
+            </tr>
+          </table>
+          <table
+            class="zl-stack"
+            border="0"
+            cellpadding="0"
+            cellspacing="0"
+            width="100%"
+            role="presentation"
+            style="
+              border-collapse: collapse;
+              mso-table-lspace: 0pt;
+              mso-table-rspace: 0pt;
+              width: 100%;
+            "
+          >
+            <tr>
               <td
                 class="zl-cell"
-                width="270"
+                width="172"
                 valign="top"
-                bgcolor="#FFF1E6"
                 style="
-                  width: 270px;
+                  width: 172px;
                   vertical-align: top;
-                  background-color: #fff1e6;
-                  padding: 20px 18px;
+                  border-top: 1px solid #222e3e;
+                  padding: 16px 0 18px;
+                  font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
+                  font-size: 32px;
+                  line-height: 36px;
+                  mso-line-height-rule: exactly;
+                  color: #ed630f;
+                  font-weight: 800;
+                  text-align: left;
+                  letter-spacing: -0.5px;
+                "
+              >
+                1 tarif
+              </td>
+              <td
+                class="zl-cell zl-nb"
+                width="364"
+                valign="top"
+                style="
+                  width: 364px;
+                  vertical-align: top;
+                  border-top: 1px solid #222e3e;
+                  padding: 18px 0 20px;
                 "
               >
                 <table
@@ -335,28 +375,12 @@
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 30px;
-                        line-height: 36px;
-                        mso-line-height-rule: exactly;
-                        color: #ed630f;
-                        font-weight: 700;
-                        text-align: left;
-                      "
-                    >
-                      1 tarif
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 16px;
-                        line-height: 22px;
+                        font-size: 17px;
+                        line-height: 24px;
                         mso-line-height-rule: exactly;
                         color: #222e3e;
                         font-weight: 700;
                         text-align: left;
-                        padding-top: 8px;
                       "
                     >
                       Aujourd’hui. Et demain.
@@ -366,13 +390,13 @@
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 14px;
-                        line-height: 21px;
+                        font-size: 15px;
+                        line-height: 23px;
                         mso-line-height-rule: exactly;
                         color: #5e6a7b;
                         font-weight: 400;
                         text-align: left;
-                        padding-top: 6px;
+                        padding-top: 4px;
                       "
                     >
                       Toutes les fonctionnalités sont incluses. Votre tarif de souscription reste
@@ -384,6 +408,7 @@
             </tr>
           </table>
           <table
+            class="zl-stack"
             border="0"
             cellpadding="0"
             cellspacing="0"
@@ -397,8 +422,84 @@
             "
           >
             <tr>
-              <td class="zl-vgap" height="12" style="height: 12px; font-size: 0; line-height: 0">
-                &nbsp;
+              <td
+                class="zl-cell"
+                width="172"
+                valign="top"
+                style="
+                  width: 172px;
+                  vertical-align: top;
+                  border-top: 1px solid #222e3e;
+                  padding: 16px 0 18px;
+                  font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
+                  font-size: 32px;
+                  line-height: 36px;
+                  mso-line-height-rule: exactly;
+                  color: #ed630f;
+                  font-weight: 800;
+                  text-align: left;
+                  letter-spacing: -0.5px;
+                "
+              >
+                En direct
+              </td>
+              <td
+                class="zl-cell zl-nb"
+                width="364"
+                valign="top"
+                style="
+                  width: 364px;
+                  vertical-align: top;
+                  border-top: 1px solid #222e3e;
+                  padding: 18px 0 20px;
+                "
+              >
+                <table
+                  border="0"
+                  cellpadding="0"
+                  cellspacing="0"
+                  width="100%"
+                  role="presentation"
+                  style="
+                    border-collapse: collapse;
+                    mso-table-lspace: 0pt;
+                    mso-table-rspace: 0pt;
+                    width: 100%;
+                  "
+                >
+                  <tr>
+                    <td
+                      style="
+                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
+                        font-size: 17px;
+                        line-height: 24px;
+                        mso-line-height-rule: exactly;
+                        color: #222e3e;
+                        font-weight: 700;
+                        text-align: left;
+                      "
+                    >
+                      De vrais interlocuteurs.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      style="
+                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
+                        font-size: 15px;
+                        line-height: 23px;
+                        mso-line-height-rule: exactly;
+                        color: #5e6a7b;
+                        font-weight: 400;
+                        text-align: left;
+                        padding-top: 4px;
+                      "
+                    >
+                      Vous disposez même des numéros de téléphone portable des membres de notre
+                      équipe support. Une équipe en France.
+                    </td>
+                  </tr>
+                </table>
               </td>
             </tr>
           </table>
@@ -419,92 +520,34 @@
             <tr>
               <td
                 class="zl-cell"
-                width="270"
+                width="172"
                 valign="top"
-                bgcolor="#FFF1E6"
                 style="
-                  width: 270px;
+                  width: 172px;
                   vertical-align: top;
-                  background-color: #fff1e6;
-                  padding: 20px 18px;
+                  border-top: 1px solid #222e3e;
+                  padding: 16px 0 18px;
+                  font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
+                  font-size: 32px;
+                  line-height: 36px;
+                  mso-line-height-rule: exactly;
+                  color: #ed630f;
+                  font-weight: 800;
+                  text-align: left;
+                  letter-spacing: -0.5px;
                 "
               >
-                <table
-                  border="0"
-                  cellpadding="0"
-                  cellspacing="0"
-                  width="100%"
-                  role="presentation"
-                  style="
-                    border-collapse: collapse;
-                    mso-table-lspace: 0pt;
-                    mso-table-rspace: 0pt;
-                    width: 100%;
-                  "
-                >
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 30px;
-                        line-height: 36px;
-                        mso-line-height-rule: exactly;
-                        color: #ed630f;
-                        font-weight: 700;
-                        text-align: left;
-                      "
-                    >
-                      En direct
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 16px;
-                        line-height: 22px;
-                        mso-line-height-rule: exactly;
-                        color: #222e3e;
-                        font-weight: 700;
-                        text-align: left;
-                        padding-top: 8px;
-                      "
-                    >
-                      De vrais interlocuteurs.
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 14px;
-                        line-height: 21px;
-                        mso-line-height-rule: exactly;
-                        color: #5e6a7b;
-                        font-weight: 400;
-                        text-align: left;
-                        padding-top: 6px;
-                      "
-                    >
-                      Vous disposez même des numéros de téléphone portable des membres de notre
-                      équipe support. Une équipe en France.
-                    </td>
-                  </tr>
-                </table>
-              </td>
-              <td class="zl-gap" width="12" style="width: 12px; font-size: 0; line-height: 0">
-                &nbsp;
+                Zéro
               </td>
               <td
-                class="zl-cell"
-                width="270"
+                class="zl-cell zl-nb"
+                width="364"
                 valign="top"
-                bgcolor="#FFF1E6"
                 style="
-                  width: 270px;
+                  width: 364px;
                   vertical-align: top;
-                  background-color: #fff1e6;
-                  padding: 20px 18px;
+                  border-top: 1px solid #222e3e;
+                  padding: 18px 0 20px;
                 "
               >
                 <table
@@ -524,28 +567,12 @@
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 30px;
-                        line-height: 36px;
-                        mso-line-height-rule: exactly;
-                        color: #ed630f;
-                        font-weight: 700;
-                        text-align: left;
-                      "
-                    >
-                      Zéro
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 16px;
-                        line-height: 22px;
+                        font-size: 17px;
+                        line-height: 24px;
                         mso-line-height-rule: exactly;
                         color: #222e3e;
                         font-weight: 700;
                         text-align: left;
-                        padding-top: 8px;
                       "
                     >
                       Engagement de durée.
@@ -555,13 +582,13 @@
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 14px;
-                        line-height: 21px;
+                        font-size: 15px;
+                        line-height: 23px;
                         mso-line-height-rule: exactly;
                         color: #5e6a7b;
                         font-weight: 400;
                         text-align: left;
-                        padding-top: 6px;
+                        padding-top: 4px;
                       "
                     >
                       Vous restez libre de votre choix, sans être lié par un engagement de durée.
@@ -570,56 +597,69 @@
                 </table>
               </td>
             </tr>
+          </table>
+          <table
+            border="0"
+            cellpadding="0"
+            cellspacing="0"
+            width="100%"
+            role="presentation"
+            style="
+              border-collapse: collapse;
+              mso-table-lspace: 0pt;
+              mso-table-rspace: 0pt;
+              width: 100%;
+            "
+          >
+            <tr>
+              <td
+                height="1"
+                bgcolor="#222E3E"
+                style="height: 1px; background-color: #222e3e; font-size: 0; line-height: 0"
+              >
+                &nbsp;
+              </td>
+            </tr>
           </table></mj-text
         ></mj-column
       ></mj-section
     >
-    <mj-section background-color="#ED630F" padding="28px 40px 36px" css-class="zl-pad"
+    <mj-section background-color="#ED630F" padding="40px 32px 42px" css-class="zl-pad"
       ><mj-column width="100%"
         ><mj-text
           padding="0"
-          font-size="64px"
-          line-height="48px"
-          color="#FFD3B3"
-          font-weight="800"
-          align="center"
-          css-class="zl-txt"
-          >&ldquo;</mj-text
-        ><mj-text
-          padding="0"
-          font-size="22px"
-          line-height="31px"
+          font-size="26px"
+          line-height="34px"
           color="#ffffff"
           font-weight="700"
-          align="center"
-          css-class="zl-txt"
-          >Nous préférons vous fidéliser par la qualité de nos services plutôt que par la durée de
-          votre contrat.</mj-text
+          align="left"
+          letter-spacing="-0.2px"
+          >«&nbsp;Nous préférons vous fidéliser par la qualité de nos services plutôt que par la
+          durée de votre contrat.&nbsp;»</mj-text
         ></mj-column
       ></mj-section
     >
-    <mj-section background-color="#ffffff" padding="44px 24px 44px" css-class="zl-pad"
+    <mj-section background-color="#ffffff" padding="52px 32px 52px" css-class="zl-pad"
       ><mj-column width="100%"
         ><mj-text
-          padding="0 0 14px"
-          font-size="26px"
-          line-height="33px"
+          padding="0 0 12px"
+          font-size="30px"
+          line-height="36px"
           color="#222E3E"
-          font-weight="700"
-          align="center"
-          css-class="zl-txt"
-          >Tout votre cabinet.<br />Toutes vos fonctionnalités.</mj-text
+          font-weight="800"
+          align="left"
+          letter-spacing="-0.3px"
+          >Tout votre cabinet. Toutes vos fonctionnalités.</mj-text
         ><mj-text
           padding="0 0 28px"
           font-size="16px"
           line-height="25px"
           color="#5E6A7B"
           font-weight="400"
-          align="center"
-          css-class="zl-txt"
+          align="left"
           >Une solution conçue pour les avocats, qui vous accompagne dans chaque aspect de votre
           activité.</mj-text
-        ><mj-text padding="0" css-class="zl-txt"
+        ><mj-text padding="0"
           ><table
             class="zl-stack"
             border="0"
@@ -637,14 +677,13 @@
             <tr>
               <td
                 class="zl-cell"
-                width="270"
+                width="256"
                 valign="top"
-                bgcolor="#F3F6F9"
                 style="
-                  width: 270px;
+                  width: 256px;
                   vertical-align: top;
-                  background-color: #f3f6f9;
-                  padding: 20px 18px;
+                  border-top: 1px solid #d5d9df;
+                  padding: 12px 0 16px;
                 "
               >
                 <table
@@ -664,31 +703,16 @@
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 14px;
-                        line-height: 18px;
-                        mso-line-height-rule: exactly;
-                        color: #ed630f;
-                        font-weight: 700;
-                        text-align: left;
-                      "
-                    >
-                      01
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 16px;
                         line-height: 22px;
                         mso-line-height-rule: exactly;
                         color: #222e3e;
                         font-weight: 700;
                         text-align: left;
-                        padding-top: 6px;
                       "
                     >
-                      Gestion des dossiers
+                      <span style="color: #ed630f; font-weight: 400">01</span>&nbsp;&nbsp;Gestion
+                      des dossiers
                     </td>
                   </tr>
                   <tr>
@@ -696,12 +720,12 @@
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 14px;
-                        line-height: 20px;
+                        line-height: 21px;
                         mso-line-height-rule: exactly;
                         color: #5e6a7b;
                         font-weight: 400;
                         text-align: left;
-                        padding-top: 4px;
+                        padding-top: 2px;
                       "
                     >
                       Clients, contacts, CRM et suivi des dossiers.
@@ -709,19 +733,18 @@
                   </tr>
                 </table>
               </td>
-              <td class="zl-gap" width="12" style="width: 12px; font-size: 0; line-height: 0">
+              <td class="zl-gap0" width="24" style="width: 24px; font-size: 0; line-height: 0">
                 &nbsp;
               </td>
               <td
                 class="zl-cell"
-                width="270"
+                width="256"
                 valign="top"
-                bgcolor="#F3F6F9"
                 style="
-                  width: 270px;
+                  width: 256px;
                   vertical-align: top;
-                  background-color: #f3f6f9;
-                  padding: 20px 18px;
+                  border-top: 1px solid #d5d9df;
+                  padding: 12px 0 16px;
                 "
               >
                 <table
@@ -741,31 +764,16 @@
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 14px;
-                        line-height: 18px;
-                        mso-line-height-rule: exactly;
-                        color: #ed630f;
-                        font-weight: 700;
-                        text-align: left;
-                      "
-                    >
-                      02
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 16px;
                         line-height: 22px;
                         mso-line-height-rule: exactly;
                         color: #222e3e;
                         font-weight: 700;
                         text-align: left;
-                        padding-top: 6px;
                       "
                     >
-                      Gestion des temps
+                      <span style="color: #ed630f; font-weight: 400">02</span>&nbsp;&nbsp;Gestion
+                      des temps
                     </td>
                   </tr>
                   <tr>
@@ -773,12 +781,12 @@
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 14px;
-                        line-height: 20px;
+                        line-height: 21px;
                         mso-line-height-rule: exactly;
                         color: #5e6a7b;
                         font-weight: 400;
                         text-align: left;
-                        padding-top: 4px;
+                        padding-top: 2px;
                       "
                     >
                       Diligences, chronomètres, dictée vocale et feuilles de temps.
@@ -789,25 +797,6 @@
             </tr>
           </table>
           <table
-            border="0"
-            cellpadding="0"
-            cellspacing="0"
-            width="100%"
-            role="presentation"
-            style="
-              border-collapse: collapse;
-              mso-table-lspace: 0pt;
-              mso-table-rspace: 0pt;
-              width: 100%;
-            "
-          >
-            <tr>
-              <td class="zl-vgap" height="12" style="height: 12px; font-size: 0; line-height: 0">
-                &nbsp;
-              </td>
-            </tr>
-          </table>
-          <table
             class="zl-stack"
             border="0"
             cellpadding="0"
@@ -824,14 +813,13 @@
             <tr>
               <td
                 class="zl-cell"
-                width="270"
+                width="256"
                 valign="top"
-                bgcolor="#F3F6F9"
                 style="
-                  width: 270px;
+                  width: 256px;
                   vertical-align: top;
-                  background-color: #f3f6f9;
-                  padding: 20px 18px;
+                  border-top: 1px solid #d5d9df;
+                  padding: 12px 0 16px;
                 "
               >
                 <table
@@ -851,31 +839,16 @@
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 14px;
-                        line-height: 18px;
-                        mso-line-height-rule: exactly;
-                        color: #ed630f;
-                        font-weight: 700;
-                        text-align: left;
-                      "
-                    >
-                      03
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 16px;
                         line-height: 22px;
                         mso-line-height-rule: exactly;
                         color: #222e3e;
                         font-weight: 700;
                         text-align: left;
-                        padding-top: 6px;
                       "
                     >
-                      Facturation
+                      <span style="color: #ed630f; font-weight: 400">03</span
+                      >&nbsp;&nbsp;Facturation
                     </td>
                   </tr>
                   <tr>
@@ -883,12 +856,12 @@
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 14px;
-                        line-height: 20px;
+                        line-height: 21px;
                         mso-line-height-rule: exactly;
                         color: #5e6a7b;
                         font-weight: 400;
                         text-align: left;
-                        padding-top: 4px;
+                        padding-top: 2px;
                       "
                     >
                       Forfaits, temps passé, provisions, frais et débours.
@@ -896,19 +869,18 @@
                   </tr>
                 </table>
               </td>
-              <td class="zl-gap" width="12" style="width: 12px; font-size: 0; line-height: 0">
+              <td class="zl-gap0" width="24" style="width: 24px; font-size: 0; line-height: 0">
                 &nbsp;
               </td>
               <td
                 class="zl-cell"
-                width="270"
+                width="256"
                 valign="top"
-                bgcolor="#F3F6F9"
                 style="
-                  width: 270px;
+                  width: 256px;
                   vertical-align: top;
-                  background-color: #f3f6f9;
-                  padding: 20px 18px;
+                  border-top: 1px solid #d5d9df;
+                  padding: 12px 0 16px;
                 "
               >
                 <table
@@ -928,31 +900,16 @@
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 14px;
-                        line-height: 18px;
-                        mso-line-height-rule: exactly;
-                        color: #ed630f;
-                        font-weight: 700;
-                        text-align: left;
-                      "
-                    >
-                      04
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 16px;
                         line-height: 22px;
                         mso-line-height-rule: exactly;
                         color: #222e3e;
                         font-weight: 700;
                         text-align: left;
-                        padding-top: 6px;
                       "
                     >
-                      Pilotage financier
+                      <span style="color: #ed630f; font-weight: 400">04</span>&nbsp;&nbsp;Pilotage
+                      financier
                     </td>
                   </tr>
                   <tr>
@@ -960,12 +917,12 @@
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 14px;
-                        line-height: 20px;
+                        line-height: 21px;
                         mso-line-height-rule: exactly;
                         color: #5e6a7b;
                         font-weight: 400;
                         text-align: left;
-                        padding-top: 4px;
+                        padding-top: 2px;
                       "
                     >
                       Rentabilité, trésorerie, impayés et rapprochement bancaire.
@@ -976,25 +933,6 @@
             </tr>
           </table>
           <table
-            border="0"
-            cellpadding="0"
-            cellspacing="0"
-            width="100%"
-            role="presentation"
-            style="
-              border-collapse: collapse;
-              mso-table-lspace: 0pt;
-              mso-table-rspace: 0pt;
-              width: 100%;
-            "
-          >
-            <tr>
-              <td class="zl-vgap" height="12" style="height: 12px; font-size: 0; line-height: 0">
-                &nbsp;
-              </td>
-            </tr>
-          </table>
-          <table
             class="zl-stack"
             border="0"
             cellpadding="0"
@@ -1011,14 +949,13 @@
             <tr>
               <td
                 class="zl-cell"
-                width="270"
+                width="256"
                 valign="top"
-                bgcolor="#F3F6F9"
                 style="
-                  width: 270px;
+                  width: 256px;
                   vertical-align: top;
-                  background-color: #f3f6f9;
-                  padding: 20px 18px;
+                  border-top: 1px solid #d5d9df;
+                  padding: 12px 0 16px;
                 "
               >
                 <table
@@ -1038,31 +975,16 @@
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 14px;
-                        line-height: 18px;
-                        mso-line-height-rule: exactly;
-                        color: #ed630f;
-                        font-weight: 700;
-                        text-align: left;
-                      "
-                    >
-                      05
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 16px;
                         line-height: 22px;
                         mso-line-height-rule: exactly;
                         color: #222e3e;
                         font-weight: 700;
                         text-align: left;
-                        padding-top: 6px;
                       "
                     >
-                      Gestion documentaire
+                      <span style="color: #ed630f; font-weight: 400">05</span>&nbsp;&nbsp;Gestion
+                      documentaire
                     </td>
                   </tr>
                   <tr>
@@ -1070,12 +992,12 @@
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 14px;
-                        line-height: 20px;
+                        line-height: 21px;
                         mso-line-height-rule: exactly;
                         color: #5e6a7b;
                         font-weight: 400;
                         text-align: left;
-                        padding-top: 4px;
+                        padding-top: 2px;
                       "
                     >
                       Modèles Word et organisation de vos documents.
@@ -1083,19 +1005,18 @@
                   </tr>
                 </table>
               </td>
-              <td class="zl-gap" width="12" style="width: 12px; font-size: 0; line-height: 0">
+              <td class="zl-gap0" width="24" style="width: 24px; font-size: 0; line-height: 0">
                 &nbsp;
               </td>
               <td
                 class="zl-cell"
-                width="270"
+                width="256"
                 valign="top"
-                bgcolor="#F3F6F9"
                 style="
-                  width: 270px;
+                  width: 256px;
                   vertical-align: top;
-                  background-color: #f3f6f9;
-                  padding: 20px 18px;
+                  border-top: 1px solid #d5d9df;
+                  padding: 12px 0 16px;
                 "
               >
                 <table
@@ -1115,31 +1036,16 @@
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 14px;
-                        line-height: 18px;
-                        mso-line-height-rule: exactly;
-                        color: #ed630f;
-                        font-weight: 700;
-                        text-align: left;
-                      "
-                    >
-                      06
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 16px;
                         line-height: 22px;
                         mso-line-height-rule: exactly;
                         color: #222e3e;
                         font-weight: 700;
                         text-align: left;
-                        padding-top: 6px;
                       "
                     >
-                      Tampon numérique
+                      <span style="color: #ed630f; font-weight: 400">06</span>&nbsp;&nbsp;Tampon
+                      numérique
                     </td>
                   </tr>
                   <tr>
@@ -1147,12 +1053,12 @@
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 14px;
-                        line-height: 20px;
+                        line-height: 21px;
                         mso-line-height-rule: exactly;
                         color: #5e6a7b;
                         font-weight: 400;
                         text-align: left;
-                        padding-top: 4px;
+                        padding-top: 2px;
                       "
                     >
                       Numérotation et tamponnage de vos pièces.
@@ -1163,25 +1069,6 @@
             </tr>
           </table>
           <table
-            border="0"
-            cellpadding="0"
-            cellspacing="0"
-            width="100%"
-            role="presentation"
-            style="
-              border-collapse: collapse;
-              mso-table-lspace: 0pt;
-              mso-table-rspace: 0pt;
-              width: 100%;
-            "
-          >
-            <tr>
-              <td class="zl-vgap" height="12" style="height: 12px; font-size: 0; line-height: 0">
-                &nbsp;
-              </td>
-            </tr>
-          </table>
-          <table
             class="zl-stack"
             border="0"
             cellpadding="0"
@@ -1198,14 +1085,13 @@
             <tr>
               <td
                 class="zl-cell"
-                width="270"
+                width="256"
                 valign="top"
-                bgcolor="#F3F6F9"
                 style="
-                  width: 270px;
+                  width: 256px;
                   vertical-align: top;
-                  background-color: #f3f6f9;
-                  padding: 20px 18px;
+                  border-top: 1px solid #d5d9df;
+                  padding: 12px 0 16px;
                 "
               >
                 <table
@@ -1225,31 +1111,16 @@
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 14px;
-                        line-height: 18px;
-                        mso-line-height-rule: exactly;
-                        color: #ed630f;
-                        font-weight: 700;
-                        text-align: left;
-                      "
-                    >
-                      07
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 16px;
                         line-height: 22px;
                         mso-line-height-rule: exactly;
                         color: #222e3e;
                         font-weight: 700;
                         text-align: left;
-                        padding-top: 6px;
                       "
                     >
-                      Conformité LCB-FT
+                      <span style="color: #ed630f; font-weight: 400">07</span>&nbsp;&nbsp;Conformité
+                      LCB-FT
                     </td>
                   </tr>
                   <tr>
@@ -1257,12 +1128,12 @@
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 14px;
-                        line-height: 20px;
+                        line-height: 21px;
                         mso-line-height-rule: exactly;
                         color: #5e6a7b;
                         font-weight: 400;
                         text-align: left;
-                        padding-top: 4px;
+                        padding-top: 2px;
                       "
                     >
                       Un module intégré à votre environnement de gestion.
@@ -1270,19 +1141,18 @@
                   </tr>
                 </table>
               </td>
-              <td class="zl-gap" width="12" style="width: 12px; font-size: 0; line-height: 0">
+              <td class="zl-gap0" width="24" style="width: 24px; font-size: 0; line-height: 0">
                 &nbsp;
               </td>
               <td
                 class="zl-cell"
-                width="270"
+                width="256"
                 valign="top"
-                bgcolor="#F3F6F9"
                 style="
-                  width: 270px;
+                  width: 256px;
                   vertical-align: top;
-                  background-color: #f3f6f9;
-                  padding: 20px 18px;
+                  border-top: 1px solid #d5d9df;
+                  padding: 12px 0 16px;
                 "
               >
                 <table
@@ -1302,31 +1172,16 @@
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 14px;
-                        line-height: 18px;
-                        mso-line-height-rule: exactly;
-                        color: #ed630f;
-                        font-weight: 700;
-                        text-align: left;
-                      "
-                    >
-                      08
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 16px;
                         line-height: 22px;
                         mso-line-height-rule: exactly;
                         color: #222e3e;
                         font-weight: 700;
                         text-align: left;
-                        padding-top: 6px;
                       "
                     >
-                      Organisation
+                      <span style="color: #ed630f; font-weight: 400">08</span
+                      >&nbsp;&nbsp;Organisation
                     </td>
                   </tr>
                   <tr>
@@ -1334,12 +1189,12 @@
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 14px;
-                        line-height: 20px;
+                        line-height: 21px;
                         mso-line-height-rule: exactly;
                         color: #5e6a7b;
                         font-weight: 400;
                         text-align: left;
-                        padding-top: 4px;
+                        padding-top: 2px;
                       "
                     >
                       Agendas, tâches, échéances et collaboration.
@@ -1350,25 +1205,6 @@
             </tr>
           </table>
           <table
-            border="0"
-            cellpadding="0"
-            cellspacing="0"
-            width="100%"
-            role="presentation"
-            style="
-              border-collapse: collapse;
-              mso-table-lspace: 0pt;
-              mso-table-rspace: 0pt;
-              width: 100%;
-            "
-          >
-            <tr>
-              <td class="zl-vgap" height="12" style="height: 12px; font-size: 0; line-height: 0">
-                &nbsp;
-              </td>
-            </tr>
-          </table>
-          <table
             class="zl-stack"
             border="0"
             cellpadding="0"
@@ -1385,14 +1221,13 @@
             <tr>
               <td
                 class="zl-cell"
-                width="270"
+                width="256"
                 valign="top"
-                bgcolor="#F3F6F9"
                 style="
-                  width: 270px;
+                  width: 256px;
                   vertical-align: top;
-                  background-color: #f3f6f9;
-                  padding: 20px 18px;
+                  border-top: 1px solid #d5d9df;
+                  padding: 12px 0 16px;
                 "
               >
                 <table
@@ -1412,31 +1247,16 @@
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 14px;
-                        line-height: 18px;
-                        mso-line-height-rule: exactly;
-                        color: #ed630f;
-                        font-weight: 700;
-                        text-align: left;
-                      "
-                    >
-                      09
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 16px;
                         line-height: 22px;
                         mso-line-height-rule: exactly;
                         color: #222e3e;
                         font-weight: 700;
                         text-align: left;
-                        padding-top: 6px;
                       "
                     >
-                      Microsoft 365
+                      <span style="color: #ed630f; font-weight: 400">09</span>&nbsp;&nbsp;Microsoft
+                      365
                     </td>
                   </tr>
                   <tr>
@@ -1444,12 +1264,12 @@
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 14px;
-                        line-height: 20px;
+                        line-height: 21px;
                         mso-line-height-rule: exactly;
                         color: #5e6a7b;
                         font-weight: 400;
                         text-align: left;
-                        padding-top: 4px;
+                        padding-top: 2px;
                       "
                     >
                       Intégration Outlook, OneDrive et SharePoint.
@@ -1457,19 +1277,18 @@
                   </tr>
                 </table>
               </td>
-              <td class="zl-gap" width="12" style="width: 12px; font-size: 0; line-height: 0">
+              <td class="zl-gap0" width="24" style="width: 24px; font-size: 0; line-height: 0">
                 &nbsp;
               </td>
               <td
                 class="zl-cell"
-                width="270"
+                width="256"
                 valign="top"
-                bgcolor="#F3F6F9"
                 style="
-                  width: 270px;
+                  width: 256px;
                   vertical-align: top;
-                  background-color: #f3f6f9;
-                  padding: 20px 18px;
+                  border-top: 1px solid #d5d9df;
+                  padding: 12px 0 16px;
                 "
               >
                 <table
@@ -1489,31 +1308,15 @@
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 14px;
-                        line-height: 18px;
-                        mso-line-height-rule: exactly;
-                        color: #ed630f;
-                        font-weight: 700;
-                        text-align: left;
-                      "
-                    >
-                      10
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 16px;
                         line-height: 22px;
                         mso-line-height-rule: exactly;
                         color: #222e3e;
                         font-weight: 700;
                         text-align: left;
-                        padding-top: 6px;
                       "
                     >
-                      Mobilité
+                      <span style="color: #ed630f; font-weight: 400">10</span>&nbsp;&nbsp;Mobilité
                     </td>
                   </tr>
                   <tr>
@@ -1521,12 +1324,12 @@
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 14px;
-                        line-height: 20px;
+                        line-height: 21px;
                         mso-line-height-rule: exactly;
                         color: #5e6a7b;
                         font-weight: 400;
                         text-align: left;
-                        padding-top: 4px;
+                        padding-top: 2px;
                       "
                     >
                       Votre activité accessible depuis votre smartphone.
@@ -1535,9 +1338,8 @@
                 </table>
               </td>
             </tr>
-          </table></mj-text
-        ><mj-spacer height="16px" /><mj-text padding="0" css-class="zl-txt"
-          ><table
+          </table>
+          <table
             border="0"
             cellpadding="0"
             cellspacing="0"
@@ -1552,121 +1354,249 @@
           >
             <tr>
               <td
-                bgcolor="#FFF1E6"
-                style="
-                  background-color: #fff1e6;
-                  border-top: 4px solid #ed630f;
-                  mso-border-top-alt: 4px solid #ed630f;
-                  padding: 20px 24px;
-                  text-align: center;
-                "
+                height="2"
+                bgcolor="#222E3E"
+                style="height: 2px; background-color: #222e3e; font-size: 0; line-height: 0"
               >
+                &nbsp;
+              </td>
+            </tr>
+          </table></mj-text
+        ><mj-text
+          padding="18px 0 2px"
+          font-size="20px"
+          line-height="28px"
+          color="#222E3E"
+          font-weight="800"
+          align="left"
+          >Toutes ces fonctionnalités sont incluses.</mj-text
+        ><mj-text
+          padding="0"
+          font-size="16px"
+          line-height="25px"
+          color="#5E6A7B"
+          font-weight="400"
+          align="left"
+          >Pas de modules supplémentaires. Pas d’offre à tiroirs.</mj-text
+        ></mj-column
+      ></mj-section
+    >
+    <mj-section background-color="#222E3E" padding="40px 32px" css-class="zl-pad"
+      ><mj-column width="100%"
+        ><mj-text
+          padding="0 0 4px"
+          font-size="30px"
+          line-height="36px"
+          color="#ffffff"
+          font-weight="800"
+          align="left"
+          letter-spacing="-0.3px"
+          >L’innovation est incluse.</mj-text
+        ><mj-text
+          padding="0"
+          font-size="18px"
+          line-height="26px"
+          color="#ED630F"
+          font-weight="700"
+          align="left"
+          >Votre logiciel évolue. Pas votre tarif.</mj-text
+        ></mj-column
+      ></mj-section
+    >
+    <mj-section background-color="#ffffff" padding="52px 32px 44px" css-class="zl-pad"
+      ><mj-column width="100%"
+        ><mj-text
+          padding="0 0 8px"
+          font-size="15px"
+          line-height="22px"
+          color="#ED630F"
+          font-weight="700"
+          align="left"
+          >ChatGPT &times; zLawyer &times; Claude</mj-text
+        ><mj-text
+          padding="0 0 12px"
+          font-size="30px"
+          line-height="36px"
+          color="#222E3E"
+          font-weight="800"
+          align="left"
+          letter-spacing="-0.3px"
+          >Votre IA. Directement connectée à votre cabinet.</mj-text
+        ><mj-text
+          padding="0 0 24px"
+          font-size="16px"
+          line-height="25px"
+          color="#5E6A7B"
+          font-weight="400"
+          align="left"
+          >Grâce au <strong style="color: #222e3e">connecteur MCP</strong>, interrogez les données
+          de votre cabinet en langage naturel depuis votre assistant IA préféré.</mj-text
+        ><mj-text padding="0"
+          ><table
+            border="0"
+            cellpadding="0"
+            cellspacing="0"
+            width="100%"
+            role="presentation"
+            style="
+              border-collapse: collapse;
+              mso-table-lspace: 0pt;
+              mso-table-rspace: 0pt;
+              width: 100%;
+            "
+          >
+            <tr>
+              <td align="right" style="padding: 0 0 8px">
                 <table
                   border="0"
                   cellpadding="0"
                   cellspacing="0"
-                  width="100%"
                   role="presentation"
-                  style="
-                    border-collapse: collapse;
-                    mso-table-lspace: 0pt;
-                    mso-table-rspace: 0pt;
-                    width: 100%;
-                  "
+                  style="border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt"
+                  align="right"
                 >
                   <tr>
                     <td
+                      bgcolor="#222E3E"
                       style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 18px;
-                        line-height: 26px;
-                        mso-line-height-rule: exactly;
-                        color: #222e3e;
-                        font-weight: 700;
-                        text-align: center;
-                      "
-                    >
-                      Toutes ces fonctionnalités sont incluses.
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
+                        background-color: #222e3e;
+                        border-radius: 16px 16px 2px 16px;
+                        padding: 10px 16px;
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
                         font-size: 15px;
                         line-height: 22px;
                         mso-line-height-rule: exactly;
-                        color: #5e6a7b;
-                        font-weight: 400;
-                        text-align: center;
-                        padding-top: 4px;
+                        color: #ffffff;
+                        font-weight: 600;
+                        text-align: left;
                       "
                     >
-                      Pas de modules supplémentaires. Pas d’offre à tiroirs.
+                      « Quels sont mes dossiers les plus rentables&nbsp;? »
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+          <table
+            border="0"
+            cellpadding="0"
+            cellspacing="0"
+            width="100%"
+            role="presentation"
+            style="
+              border-collapse: collapse;
+              mso-table-lspace: 0pt;
+              mso-table-rspace: 0pt;
+              width: 100%;
+            "
+          >
+            <tr>
+              <td align="right" style="padding: 0 0 8px">
+                <table
+                  border="0"
+                  cellpadding="0"
+                  cellspacing="0"
+                  role="presentation"
+                  style="border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt"
+                  align="right"
+                >
+                  <tr>
+                    <td
+                      bgcolor="#222E3E"
+                      style="
+                        background-color: #222e3e;
+                        border-radius: 16px 16px 2px 16px;
+                        padding: 10px 16px;
+                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
+                        font-size: 15px;
+                        line-height: 22px;
+                        mso-line-height-rule: exactly;
+                        color: #ffffff;
+                        font-weight: 600;
+                        text-align: left;
+                      "
+                    >
+                      « Quels clients dois-je relancer&nbsp;? »
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+          <table
+            border="0"
+            cellpadding="0"
+            cellspacing="0"
+            width="100%"
+            role="presentation"
+            style="
+              border-collapse: collapse;
+              mso-table-lspace: 0pt;
+              mso-table-rspace: 0pt;
+              width: 100%;
+            "
+          >
+            <tr>
+              <td align="right" style="padding: 0 0 8px">
+                <table
+                  border="0"
+                  cellpadding="0"
+                  cellspacing="0"
+                  role="presentation"
+                  style="border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt"
+                  align="right"
+                >
+                  <tr>
+                    <td
+                      bgcolor="#222E3E"
+                      style="
+                        background-color: #222e3e;
+                        border-radius: 16px 16px 2px 16px;
+                        padding: 10px 16px;
+                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
+                        font-size: 15px;
+                        line-height: 22px;
+                        mso-line-height-rule: exactly;
+                        color: #ffffff;
+                        font-weight: 600;
+                        text-align: left;
+                      "
+                    >
+                      « Quels sont mes temps restant à facturer&nbsp;? »
                     </td>
                   </tr>
                 </table>
               </td>
             </tr>
           </table></mj-text
-        ></mj-column
-      ></mj-section
-    >
-    <mj-section background-color="#222E3E" padding="36px 32px" css-class="zl-pad"
-      ><mj-column width="100%"
         ><mj-text
-          padding="0 0 6px"
-          font-size="28px"
-          line-height="35px"
-          color="#ffffff"
-          font-weight="700"
-          align="center"
-          css-class="zl-txt"
-          >L’innovation est incluse.</mj-text
-        ><mj-text
-          padding="0"
+          padding="18px 0 0"
           font-size="17px"
           line-height="24px"
-          color="#ED630F"
+          color="#222E3E"
           font-weight="700"
-          align="center"
-          css-class="zl-txt"
-          >Votre logiciel évolue. Pas votre tarif.</mj-text
+          align="left"
+          >Connecteur MCP inclus dans votre abonnement.</mj-text
+        ><mj-text
+          padding="6px 0 0"
+          font-size="15px"
+          line-height="22px"
+          color="#222E3E"
+          font-weight="700"
+          align="left"
+          ><a
+            class="zl-link"
+            href="https://www.zlawyer.fr/logiciel-avocats/assistant-ia-mcp/"
+            style="color: #222e3e; text-decoration: underline"
+            >En savoir plus sur le connecteur MCP&nbsp;&rarr;</a
+          ></mj-text
         ></mj-column
       ></mj-section
     >
-    <mj-section background-color="#F3F6F9" padding="44px 32px" css-class="zl-pad"
+    <mj-section background-color="#ffffff" padding="0 32px" css-class="zl-pad"
       ><mj-column width="100%"
-        ><mj-text
-          padding="0 0 12px"
-          font-size="12px"
-          line-height="16px"
-          color="#ED630F"
-          font-weight="700"
-          align="center"
-          css-class="zl-txt"
-          letter-spacing="2px"
-          >CHATGPT &times; ZLAWYER &times; CLAUDE</mj-text
-        ><mj-text
-          padding="0 0 14px"
-          font-size="26px"
-          line-height="33px"
-          color="#222E3E"
-          font-weight="700"
-          align="center"
-          css-class="zl-txt"
-          >Votre IA. Directement connectée à votre cabinet.</mj-text
-        ><mj-text
-          padding="0 0 22px"
-          font-size="16px"
-          line-height="25px"
-          color="#5E6A7B"
-          font-weight="400"
-          align="center"
-          css-class="zl-txt"
-          >Grâce au <strong style="color: #222e3e">connecteur MCP</strong>, interrogez les données
-          de votre cabinet en langage naturel depuis votre assistant IA préféré.</mj-text
-        ><mj-text padding="0" css-class="zl-txt"
+        ><mj-text padding="0"
           ><table
             border="0"
             cellpadding="0"
@@ -1682,173 +1612,35 @@
           >
             <tr>
               <td
-                bgcolor="#ffffff"
-                style="
-                  background-color: #ffffff;
-                  border-left: 4px solid #ed630f;
-                  mso-border-left-alt: 4px solid #ed630f;
-                  padding: 12px 16px;
-                  font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                  font-size: 15px;
-                  line-height: 22px;
-                  mso-line-height-rule: exactly;
-                  color: #222e3e;
-                  font-weight: 600;
-                  text-align: left;
-                "
+                height="1"
+                bgcolor="#D5D9DF"
+                style="height: 1px; background-color: #d5d9df; font-size: 0; line-height: 0"
               >
-                « Quels sont mes dossiers les plus rentables&nbsp;? »
-              </td>
-            </tr>
-          </table>
-          <table
-            border="0"
-            cellpadding="0"
-            cellspacing="0"
-            width="100%"
-            role="presentation"
-            style="
-              border-collapse: collapse;
-              mso-table-lspace: 0pt;
-              mso-table-rspace: 0pt;
-              width: 100%;
-            "
-          >
-            <tr>
-              <td height="10" style="height: 10px; font-size: 0; line-height: 0">&nbsp;</td>
-            </tr>
-          </table>
-          <table
-            border="0"
-            cellpadding="0"
-            cellspacing="0"
-            width="100%"
-            role="presentation"
-            style="
-              border-collapse: collapse;
-              mso-table-lspace: 0pt;
-              mso-table-rspace: 0pt;
-              width: 100%;
-            "
-          >
-            <tr>
-              <td
-                bgcolor="#ffffff"
-                style="
-                  background-color: #ffffff;
-                  border-left: 4px solid #ed630f;
-                  mso-border-left-alt: 4px solid #ed630f;
-                  padding: 12px 16px;
-                  font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                  font-size: 15px;
-                  line-height: 22px;
-                  mso-line-height-rule: exactly;
-                  color: #222e3e;
-                  font-weight: 600;
-                  text-align: left;
-                "
-              >
-                « Quels clients dois-je relancer&nbsp;? »
-              </td>
-            </tr>
-          </table>
-          <table
-            border="0"
-            cellpadding="0"
-            cellspacing="0"
-            width="100%"
-            role="presentation"
-            style="
-              border-collapse: collapse;
-              mso-table-lspace: 0pt;
-              mso-table-rspace: 0pt;
-              width: 100%;
-            "
-          >
-            <tr>
-              <td height="10" style="height: 10px; font-size: 0; line-height: 0">&nbsp;</td>
-            </tr>
-          </table>
-          <table
-            border="0"
-            cellpadding="0"
-            cellspacing="0"
-            width="100%"
-            role="presentation"
-            style="
-              border-collapse: collapse;
-              mso-table-lspace: 0pt;
-              mso-table-rspace: 0pt;
-              width: 100%;
-            "
-          >
-            <tr>
-              <td
-                bgcolor="#ffffff"
-                style="
-                  background-color: #ffffff;
-                  border-left: 4px solid #ed630f;
-                  mso-border-left-alt: 4px solid #ed630f;
-                  padding: 12px 16px;
-                  font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                  font-size: 15px;
-                  line-height: 22px;
-                  mso-line-height-rule: exactly;
-                  color: #222e3e;
-                  font-weight: 600;
-                  text-align: left;
-                "
-              >
-                « Quels sont mes temps restant à facturer&nbsp;? »
+                &nbsp;
               </td>
             </tr>
           </table></mj-text
+        ></mj-column
+      ></mj-section
+    >
+    <mj-section background-color="#ffffff" padding="44px 32px 52px" css-class="zl-pad"
+      ><mj-column width="100%"
         ><mj-text
-          padding="22px 0 0"
+          padding="0 0 8px"
           font-size="15px"
           line-height="22px"
           color="#ED630F"
           font-weight="700"
-          align="center"
-          css-class="zl-txt"
-          >Connecteur MCP inclus dans votre abonnement.</mj-text
-        ><mj-text
-          padding="8px 0 0"
-          font-size="14px"
-          line-height="20px"
-          color="#ED630F"
-          font-weight="600"
-          align="center"
-          css-class="zl-txt"
-          ><a
-            class="zl-link"
-            href="https://www.zlawyer.fr/logiciel-avocats/assistant-ia-mcp/"
-            style="color: #ed630f; text-decoration: underline"
-            >En savoir plus sur le connecteur MCP&nbsp;&rarr;</a
-          ></mj-text
-        ></mj-column
-      ></mj-section
-    >
-    <mj-section background-color="#ffffff" padding="44px 24px" css-class="zl-pad"
-      ><mj-column width="100%"
+          align="left"
+          >zLawyer &times; Pennylane</mj-text
         ><mj-text
           padding="0 0 12px"
-          font-size="12px"
-          line-height="16px"
-          color="#ED630F"
-          font-weight="700"
-          align="center"
-          css-class="zl-txt"
-          letter-spacing="2px"
-          >ZLAWYER &times; PENNYLANE</mj-text
-        ><mj-text
-          padding="0 0 14px"
-          font-size="26px"
-          line-height="33px"
+          font-size="30px"
+          line-height="36px"
           color="#222E3E"
-          font-weight="700"
-          align="center"
-          css-class="zl-txt"
+          font-weight="800"
+          align="left"
+          letter-spacing="-0.3px"
           >La facturation électronique, sans rupture.</mj-text
         ><mj-text
           padding="0 0 24px"
@@ -1856,165 +1648,70 @@
           line-height="25px"
           color="#5E6A7B"
           font-weight="400"
-          align="center"
-          css-class="zl-txt"
+          align="left"
           >Grâce à notre partenariat stratégique avec
           <strong style="color: #222e3e">Pennylane, Plateforme Agréée</strong>, gérez votre
           facturation électronique directement depuis votre environnement zLawyer.</mj-text
         ><mj-image
           src="https://raw.githubusercontent.com/AugustinBriolon/ZLAWYER-NEWSLETTERS/main/assets/tout-est-inclus-facturation-electronique.jpg"
           alt="Écran Facturation électronique dans zLawyer"
-          width="536px"
-          border="8px solid #FFF1E6"
+          width="534px"
+          border="1px solid #222E3E"
           href="https://www.zlawyer.fr/logiciel-avocats/facturation-electronique-et-zlawyer/"
         /><mj-text
           padding="20px 0 0"
-          font-size="15px"
-          line-height="22px"
-          color="#ED630F"
+          font-size="17px"
+          line-height="24px"
+          color="#222E3E"
           font-weight="700"
-          align="center"
-          css-class="zl-txt"
+          align="left"
           >Une transition intégrée à votre quotidien.</mj-text
         ><mj-text
-          padding="8px 0 0"
-          font-size="14px"
-          line-height="20px"
-          color="#ED630F"
-          font-weight="600"
-          align="center"
-          css-class="zl-txt"
+          padding="6px 0 0"
+          font-size="15px"
+          line-height="22px"
+          color="#222E3E"
+          font-weight="700"
+          align="left"
           ><a
             class="zl-link"
             href="https://www.zlawyer.fr/logiciel-avocats/facturation-electronique-et-zlawyer/"
-            style="color: #ed630f; text-decoration: underline"
+            style="color: #222e3e; text-decoration: underline"
             >Découvrir la facturation électronique zLawyer&nbsp;&rarr;</a
           ></mj-text
         ></mj-column
       ></mj-section
     >
-    <mj-section background-color="#FFF1E6" padding="44px 32px" css-class="zl-pad"
+    <mj-section background-color="#F4F0EA" padding="48px 32px" css-class="zl-pad"
       ><mj-column width="100%"
         ><mj-text
-          padding="0 0 14px"
-          font-size="26px"
-          line-height="33px"
-          color="#222E3E"
-          font-weight="700"
-          align="center"
-          css-class="zl-txt"
-          >Vos documents. Votre cloud.<br />Votre indépendance.</mj-text
-        ><mj-text
           padding="0 0 12px"
-          font-size="17px"
-          line-height="25px"
+          font-size="30px"
+          line-height="36px"
+          color="#222E3E"
+          font-weight="800"
+          align="left"
+          letter-spacing="-0.3px"
+          >Vos documents. Votre cloud. Votre indépendance.</mj-text
+        ><mj-text
+          padding="0 0 10px"
+          font-size="18px"
+          line-height="26px"
           color="#222E3E"
           font-weight="700"
-          align="center"
-          css-class="zl-txt"
+          align="left"
           >Pourquoi payer pour un espace de stockage dont vous disposez déjà&nbsp;?</mj-text
         ><mj-text
-          padding="0 0 22px"
+          padding="0 0 20px"
           font-size="16px"
           line-height="25px"
           color="#5E6A7B"
           font-weight="400"
-          align="center"
-          css-class="zl-txt"
+          align="left"
           >zLawyer s’appuie sur votre environnement documentaire Microsoft 365. Vous conservez la
           maîtrise de vos documents, sans multiplier les espaces de stockage.</mj-text
-        ><mj-text padding="0" css-class="zl-txt"
+        ><mj-text padding="0"
           ><table
-            border="0"
-            cellpadding="0"
-            cellspacing="0"
-            role="presentation"
-            align="center"
-            style="border-collapse: collapse; margin: 0 auto"
-          >
-            <tr>
-              <td
-                bgcolor="#ffffff"
-                style="
-                  background-color: #ffffff;
-                  border: 1px solid #f6c9a8;
-                  padding: 6px 12px;
-                  font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                  font-size: 13px;
-                  line-height: 18px;
-                  mso-line-height-rule: exactly;
-                  color: #222e3e;
-                  font-weight: 700;
-                  text-align: center;
-                "
-              >
-                Microsoft 365
-              </td>
-              <td width="8" style="width: 8px; font-size: 0; line-height: 0">&nbsp;</td>
-              <td
-                bgcolor="#ffffff"
-                style="
-                  background-color: #ffffff;
-                  border: 1px solid #f6c9a8;
-                  padding: 6px 12px;
-                  font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                  font-size: 13px;
-                  line-height: 18px;
-                  mso-line-height-rule: exactly;
-                  color: #222e3e;
-                  font-weight: 700;
-                  text-align: center;
-                "
-              >
-                OneDrive
-              </td>
-              <td width="8" style="width: 8px; font-size: 0; line-height: 0">&nbsp;</td>
-              <td
-                bgcolor="#ffffff"
-                style="
-                  background-color: #ffffff;
-                  border: 1px solid #f6c9a8;
-                  padding: 6px 12px;
-                  font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                  font-size: 13px;
-                  line-height: 18px;
-                  mso-line-height-rule: exactly;
-                  color: #222e3e;
-                  font-weight: 700;
-                  text-align: center;
-                "
-              >
-                SharePoint
-              </td>
-            </tr>
-          </table></mj-text
-        ></mj-column
-      ></mj-section
-    >
-    <mj-section background-color="#ffffff" padding="40px 32px 24px" css-class="zl-pad"
-      ><mj-column width="100%"
-        ><mj-image
-          src="https://www.zlawyer.fr/logiciel-avocats/images/pandas/panda.png"
-          alt="Le panda zLawyer"
-          width="96px"
-          padding="0 0 12px"
-        /><mj-text
-          padding="0 0 4px"
-          font-size="26px"
-          line-height="33px"
-          color="#222E3E"
-          font-weight="700"
-          align="center"
-          css-class="zl-txt"
-          >Ils nous font confiance</mj-text
-        ></mj-column
-      ></mj-section
-    >
-    <mj-section background-color="#ffffff" padding="0 24px 40px" css-class="zl-pad">
-      <mj-column width="100%">
-        <mj-text padding="0" css-class="zl-txt">
-          <table
-            class="zl-stack"
             border="0"
             cellpadding="0"
             cellspacing="0"
@@ -2029,17 +1726,53 @@
           >
             <tr>
               <td
-                class="zl-cell"
-                width="248"
-                valign="middle"
-                bgcolor="#ED630F"
-                style="
-                  width: 248px;
-                  vertical-align: middle;
-                  background-color: #ed630f;
-                  padding: 22px 12px;
-                "
+                height="1"
+                bgcolor="#222E3E"
+                style="height: 1px; background-color: #222e3e; font-size: 0; line-height: 0"
               >
+                &nbsp;
+              </td>
+            </tr>
+          </table></mj-text
+        ><mj-text
+          padding="12px 0 0"
+          font-size="15px"
+          line-height="22px"
+          color="#222E3E"
+          font-weight="700"
+          align="left"
+          >Microsoft
+          365&nbsp;&nbsp;&middot;&nbsp;&nbsp;OneDrive&nbsp;&nbsp;&middot;&nbsp;&nbsp;SharePoint</mj-text
+        ></mj-column
+      ></mj-section
+    >
+    <mj-section background-color="#ffffff" padding="52px 32px" css-class="zl-pad"
+      ><mj-column width="100%"
+        ><mj-text
+          padding="0 0 20px"
+          font-size="30px"
+          line-height="36px"
+          color="#222E3E"
+          font-weight="800"
+          align="left"
+          letter-spacing="-0.3px"
+          >Ils nous font confiance</mj-text
+        ><mj-text padding="0" css-class="zl-big"
+          ><table
+            border="0"
+            cellpadding="0"
+            cellspacing="0"
+            width="100%"
+            role="presentation"
+            style="
+              border-collapse: collapse;
+              mso-table-lspace: 0pt;
+              mso-table-rspace: 0pt;
+              width: 100%;
+            "
+          >
+            <tr>
+              <td valign="bottom" style="vertical-align: bottom; padding: 0">
                 <table
                   border="0"
                   cellpadding="0"
@@ -2057,27 +1790,56 @@
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 28px;
-                        line-height: 34px;
+                        font-size: 17px;
+                        line-height: 24px;
                         mso-line-height-rule: exactly;
-                        color: #ffffff;
-                        font-weight: 800;
-                        text-align: center;
+                        color: #222e3e;
+                        font-weight: 700;
+                        text-align: left;
                       "
                     >
-                      Près de 10&nbsp;000
+                      Près de
                     </td>
                   </tr>
                   <tr>
                     <td
                       style="
                         font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 14px;
-                        line-height: 20px;
+                        font-size: 76px;
+                        line-height: 76px;
                         mso-line-height-rule: exactly;
-                        color: #ffe3cf;
-                        font-weight: 600;
-                        text-align: center;
+                        color: #ed630f;
+                        font-weight: 800;
+                        text-align: left;
+                        letter-spacing: -2px;
+                      "
+                    >
+                      <div
+                        style="
+                          font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
+                          font-size: 76px;
+                          line-height: 76px;
+                          mso-line-height-rule: exactly;
+                          color: #ed630f;
+                          font-weight: 800;
+                          text-align: left;
+                          letter-spacing: -2px;
+                        "
+                      >
+                        10&nbsp;000
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      style="
+                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
+                        font-size: 17px;
+                        line-height: 24px;
+                        mso-line-height-rule: exactly;
+                        color: #222e3e;
+                        font-weight: 700;
+                        text-align: left;
                         padding-top: 4px;
                       "
                     >
@@ -2086,208 +1848,112 @@
                   </tr>
                 </table>
               </td>
-              <td class="zl-gap" width="8" style="width: 8px; font-size: 0; line-height: 0">
-                &nbsp;
-              </td>
               <td
-                class="zl-cell"
-                width="144"
-                valign="middle"
-                bgcolor="#222E3E"
-                style="
-                  width: 144px;
-                  vertical-align: middle;
-                  background-color: #222e3e;
-                  padding: 22px 12px;
-                "
+                width="120"
+                valign="bottom"
+                style="width: 120px; vertical-align: bottom; padding: 0"
               >
-                <table
-                  border="0"
-                  cellpadding="0"
-                  cellspacing="0"
-                  width="100%"
-                  role="presentation"
-                  style="
-                    border-collapse: collapse;
-                    mso-table-lspace: 0pt;
-                    mso-table-rspace: 0pt;
-                    width: 100%;
-                  "
-                >
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 14px;
-                        line-height: 20px;
-                        mso-line-height-rule: exactly;
-                        color: #d9dee6;
-                        font-weight: 600;
-                        text-align: center;
-                      "
-                    >
-                      depuis
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 28px;
-                        line-height: 34px;
-                        mso-line-height-rule: exactly;
-                        color: #ed630f;
-                        font-weight: 800;
-                        text-align: center;
-                        padding-top: 2px;
-                      "
-                    >
-                      2006
-                    </td>
-                  </tr>
-                </table>
+                <img
+                  src="https://www.zlawyer.fr/logiciel-avocats/images/pandas/panda.png"
+                  alt="Le panda zLawyer"
+                  width="120"
+                  style="display: block; border: 0; outline: none; width: 120px; height: auto"
+                />
               </td>
-              <td class="zl-gap" width="8" style="width: 8px; font-size: 0; line-height: 0">
-                &nbsp;
-              </td>
+            </tr></table></mj-text
+        ><mj-text padding="20px 0 0"
+          ><table
+            border="0"
+            cellpadding="0"
+            cellspacing="0"
+            width="100%"
+            role="presentation"
+            style="
+              border-collapse: collapse;
+              mso-table-lspace: 0pt;
+              mso-table-rspace: 0pt;
+              width: 100%;
+            "
+          >
+            <tr>
               <td
-                class="zl-cell"
-                width="144"
-                valign="middle"
+                height="1"
                 bgcolor="#222E3E"
-                style="
-                  width: 144px;
-                  vertical-align: middle;
-                  background-color: #222e3e;
-                  padding: 22px 12px;
-                "
+                style="height: 1px; background-color: #222e3e; font-size: 0; line-height: 0"
               >
-                <table
-                  border="0"
-                  cellpadding="0"
-                  cellspacing="0"
-                  width="100%"
-                  role="presentation"
-                  style="
-                    border-collapse: collapse;
-                    mso-table-lspace: 0pt;
-                    mso-table-rspace: 0pt;
-                    width: 100%;
-                  "
-                >
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 28px;
-                        line-height: 34px;
-                        mso-line-height-rule: exactly;
-                        color: #ed630f;
-                        font-weight: 800;
-                        text-align: center;
-                      "
-                    >
-                      100&nbsp;%
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style="
-                        font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                        font-size: 14px;
-                        line-height: 20px;
-                        mso-line-height-rule: exactly;
-                        color: #d9dee6;
-                        font-weight: 600;
-                        text-align: center;
-                        padding-top: 4px;
-                      "
-                    >
-                      éditeur français
-                    </td>
-                  </tr>
-                </table>
+                &nbsp;
               </td>
             </tr>
-          </table>
-        </mj-text>
-        <mj-text
-          padding="22px 0 6px"
-          font-size="17px"
+          </table></mj-text
+        ><mj-text
+          padding="12px 0 0"
+          font-size="16px"
           line-height="25px"
           color="#222E3E"
           font-weight="700"
-          align="center"
-          css-class="zl-txt"
+          align="left"
           >Plusieurs centaines de cabinets d’avocats.</mj-text
-        >
-        <mj-text
+        ><mj-text
+          padding="0 0 12px"
+          font-size="16px"
+          line-height="25px"
+          color="#222E3E"
+          font-weight="700"
+          align="left"
+          >Depuis 2006&nbsp;&nbsp;&middot;&nbsp;&nbsp;100&nbsp;% éditeur français</mj-text
+        ><mj-text
           padding="0"
           font-size="16px"
           line-height="25px"
           color="#5E6A7B"
           font-weight="400"
-          align="center"
-          css-class="zl-txt"
+          align="left"
           >Un logiciel enrichi au fil des besoins réels des cabinets et une équipe qui connaît votre
           métier.</mj-text
-        >
-      </mj-column>
-    </mj-section>
-    <mj-section background-color="#222E3E" padding="48px 32px" css-class="zl-pad"
+        ></mj-column
+      ></mj-section
+    >
+    <mj-section background-color="#222E3E" padding="52px 32px" css-class="zl-pad"
       ><mj-column width="100%"
         ><mj-text
-          padding="0 0 14px"
-          font-size="28px"
-          line-height="35px"
+          padding="0 0 12px"
+          font-size="30px"
+          line-height="36px"
           color="#ffffff"
-          font-weight="700"
-          align="center"
-          css-class="zl-txt"
+          font-weight="800"
+          align="left"
+          letter-spacing="-0.3px"
           >Et si vous choisissiez la liberté&nbsp;?</mj-text
         ><mj-text
           padding="0 0 24px"
           font-size="16px"
           line-height="25px"
-          color="#D9DEE6"
+          color="#C8CFD9"
           font-weight="400"
-          align="center"
-          css-class="zl-txt"
+          align="left"
           >Vous utilisez déjà un logiciel de gestion&nbsp;? Découvrez comment passer à zLawyer,
           simplement et sans frais de migration.</mj-text
-        ><mj-text padding="0" css-class="zl-txt"
+        ><mj-text padding="0"
           ><table
             border="0"
             cellpadding="0"
             cellspacing="0"
+            width="100%"
             role="presentation"
-            align="center"
-            style="border-collapse: collapse; margin: 0 auto"
+            style="
+              border-collapse: collapse;
+              mso-table-lspace: 0pt;
+              mso-table-rspace: 0pt;
+              width: 100%;
+            "
           >
             <tr>
               <td
-                width="30"
-                valign="top"
                 style="
-                  width: 30px;
-                  padding: 0 0 10px;
+                  border-top: 1px solid #3d4a5c;
+                  padding: 11px 0 12px;
                   font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                  font-size: 16px;
-                  line-height: 24px;
-                  mso-line-height-rule: exactly;
-                  color: #ed630f;
-                  font-weight: 700;
-                  text-align: left;
-                "
-              >
-                &#10003;
-              </td>
-              <td
-                valign="top"
-                style="
-                  padding: 0 0 10px;
-                  font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                  font-size: 16px;
+                  font-size: 17px;
                   line-height: 24px;
                   mso-line-height-rule: exactly;
                   color: #ffffff;
@@ -2300,28 +1966,11 @@
             </tr>
             <tr>
               <td
-                width="30"
-                valign="top"
                 style="
-                  width: 30px;
-                  padding: 0 0 10px;
+                  border-top: 1px solid #3d4a5c;
+                  padding: 11px 0 12px;
                   font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                  font-size: 16px;
-                  line-height: 24px;
-                  mso-line-height-rule: exactly;
-                  color: #ed630f;
-                  font-weight: 700;
-                  text-align: left;
-                "
-              >
-                &#10003;
-              </td>
-              <td
-                valign="top"
-                style="
-                  padding: 0 0 10px;
-                  font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                  font-size: 16px;
+                  font-size: 17px;
                   line-height: 24px;
                   mso-line-height-rule: exactly;
                   color: #ffffff;
@@ -2334,28 +1983,11 @@
             </tr>
             <tr>
               <td
-                width="30"
-                valign="top"
                 style="
-                  width: 30px;
-                  padding: 0 0 10px;
+                  border-top: 1px solid #3d4a5c;
+                  padding: 11px 0 12px;
                   font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                  font-size: 16px;
-                  line-height: 24px;
-                  mso-line-height-rule: exactly;
-                  color: #ed630f;
-                  font-weight: 700;
-                  text-align: left;
-                "
-              >
-                &#10003;
-              </td>
-              <td
-                valign="top"
-                style="
-                  padding: 0 0 10px;
-                  font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                  font-size: 16px;
+                  font-size: 17px;
                   line-height: 24px;
                   mso-line-height-rule: exactly;
                   color: #ffffff;
@@ -2368,28 +2000,11 @@
             </tr>
             <tr>
               <td
-                width="30"
-                valign="top"
                 style="
-                  width: 30px;
-                  padding: 0 0 10px;
+                  border-top: 1px solid #3d4a5c;
+                  padding: 11px 0 12px;
                   font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                  font-size: 16px;
-                  line-height: 24px;
-                  mso-line-height-rule: exactly;
-                  color: #ed630f;
-                  font-weight: 700;
-                  text-align: left;
-                "
-              >
-                &#10003;
-              </td>
-              <td
-                valign="top"
-                style="
-                  padding: 0 0 10px;
-                  font-family: &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
-                  font-size: 16px;
+                  font-size: 17px;
                   line-height: 24px;
                   mso-line-height-rule: exactly;
                   color: #ffffff;
@@ -2400,71 +2015,73 @@
                 Votre abonnement sans engagement.
               </td>
             </tr>
+            <tr>
+              <td
+                height="1"
+                bgcolor="#3D4A5C"
+                style="height: 1px; background-color: #3d4a5c; font-size: 0; line-height: 0"
+              >
+                &nbsp;
+              </td>
+            </tr>
           </table></mj-text
         ><mj-button
           href="https://www.zlawyer.fr/logiciel-avocats/contact/"
-          background-color="#ED630F"
-          color="#ffffff"
-          padding="18px 0 0"
+          padding="28px 0 0"
           css-class="zl-btn"
-          >JE RÉSERVE MA DÉMONSTRATION&nbsp;&rarr;</mj-button
+          >Je réserve ma démonstration&nbsp;&rarr;</mj-button
         ><mj-text
           padding="14px 0 0"
-          font-size="13px"
-          line-height="19px"
-          color="#AEB7C4"
+          font-size="14px"
+          line-height="20px"
+          color="#C8CFD9"
           font-weight="400"
-          align="center"
-          css-class="zl-txt"
+          align="left"
           >Démonstration personnalisée, gratuite et sans engagement.</mj-text
         ></mj-column
       ></mj-section
     >
-    <mj-section background-color="#ffffff" padding="32px 24px 36px"
+    <mj-section background-color="#ffffff" padding="28px 32px 36px" css-class="zl-pad"
       ><mj-column width="100%"
         ><mj-text
-          padding="0 0 4px"
-          font-size="22px"
-          line-height="28px"
+          padding="0 0 2px"
+          font-size="20px"
+          line-height="26px"
           color="#222E3E"
           font-weight="700"
-          align="center"
-          css-class="zl-txt"
+          align="left"
           ><a
             href="https://www.zlawyer.fr/logiciel-avocats/"
             style="color: #222e3e; text-decoration: none"
             >zLawyer</a
           ></mj-text
         ><mj-text
-          padding="0 0 6px"
+          padding="0 0 2px"
           font-size="14px"
           line-height="20px"
           color="#222E3E"
           font-weight="600"
-          align="center"
-          css-class="zl-txt"
+          align="left"
           >Tout est inclus. Même votre liberté.</mj-text
         ><mj-text
-          padding="0 0 14px"
+          padding="0 0 16px"
           font-size="14px"
           line-height="20px"
           color="#ED630F"
           font-weight="600"
-          align="center"
-          css-class="zl-txt"
+          align="left"
           ><a
             href="https://www.zlawyer.fr/logiciel-avocats/"
             style="color: #ed630f; text-decoration: none"
             >www.zlawyer.fr</a
           ></mj-text
         ><mj-text
-          padding="0 0 6px"
+          padding="0 0 4px"
           font-size="12px"
           line-height="18px"
           color="#5E6A7B"
           font-weight="400"
-          align="center"
-          css-class="zl-txt"
+          align="left"
           >Zèle Solutions — Éditeur de logiciels pour avocats</mj-text
         ><mj-text
           padding="0"
@@ -2472,21 +2089,21 @@
           line-height="18px"
           color="#5E6A7B"
           font-weight="400"
-          align="center"
-          css-class="zl-txt"
+          align="left"
           ><a
+            class="zl-link"
             href="https://www.zlawyer.fr/logiciel-avocats/politques-de-confidentialite/"
             style="color: #5e6a7b; text-decoration: underline"
             >Confidentialité</a
-          >
-          &bull;
-          <a
+          >&nbsp;&middot;&nbsp;<a
+            class="zl-link"
             href="https://www.zlawyer.fr/logiciel-avocats/politique-de-cookies/"
             style="color: #5e6a7b; text-decoration: underline"
             >Cookies</a
-          >
-          &bull;
-          <a href="[[UNSUB_LINK_FR_FR]]" style="color: #5e6a7b; text-decoration: underline"
+          >&nbsp;&middot;&nbsp;<a
+            class="zl-link"
+            href="[[UNSUB_LINK_FR_FR]]"
+            style="color: #5e6a7b; text-decoration: underline"
             >Se désabonner</a
           ></mj-text
         ></mj-column
