@@ -182,7 +182,7 @@
     <mj-section background-color="#ED630F" padding="28px 24px 24px">
       <mj-column width="100%">
         <mj-image
-          src="https://www.zlawyer.fr/logiciel-avocats/images/newsletters/tout-est-inclus-hero.jpg"
+          src="https://raw.githubusercontent.com/AugustinBriolon/ZLAWYER-NEWSLETTERS/main/assets/tout-est-inclus-hero.jpg"
           alt="Interface zLawyer sur ordinateur et smartphone"
           width="552px"
           href="https://www.zlawyer.fr/logiciel-avocats/"
@@ -1862,7 +1862,7 @@
           <strong style="color: #222e3e">Pennylane, Plateforme Agréée</strong>, gérez votre
           facturation électronique directement depuis votre environnement zLawyer.</mj-text
         ><mj-image
-          src="https://www.zlawyer.fr/logiciel-avocats/images/newsletters/tout-est-inclus-facturation-electronique.jpg"
+          src="https://raw.githubusercontent.com/AugustinBriolon/ZLAWYER-NEWSLETTERS/main/assets/tout-est-inclus-facturation-electronique.jpg"
           alt="Écran Facturation électronique dans zLawyer"
           width="536px"
           border="8px solid #FFF1E6"

@@ -11,7 +11,7 @@ Un logiciel complet. Un tarif qui n’augmente pas. Une équipe à vos côtés. 
 
 👉 [Découvrir zLawyer](https://www.zlawyer.fr/logiciel-avocats/)
 
-![Interface zLawyer sur ordinateur et smartphone](https://www.zlawyer.fr/logiciel-avocats/images/newsletters/tout-est-inclus-hero.jpg)
+![Interface zLawyer sur ordinateur et smartphone](https://raw.githubusercontent.com/AugustinBriolon/ZLAWYER-NEWSLETTERS/main/assets/tout-est-inclus-hero.jpg)
 
 ## Et si changer de logiciel devenait enfin simple ?
 
@@ -72,7 +72,7 @@ Grâce au **connecteur MCP**, interrogez les données de votre cabinet en langag
 
 Grâce à notre partenariat stratégique avec **Pennylane, Plateforme Agréée**, gérez votre facturation électronique directement depuis votre environnement zLawyer.
 
-![Écran Facturation électronique dans zLawyer](https://www.zlawyer.fr/logiciel-avocats/images/newsletters/tout-est-inclus-facturation-electronique.jpg)
+![Écran Facturation électronique dans zLawyer](https://raw.githubusercontent.com/AugustinBriolon/ZLAWYER-NEWSLETTERS/main/assets/tout-est-inclus-facturation-electronique.jpg)
 
 **Une transition intégrée à votre quotidien.**
 
