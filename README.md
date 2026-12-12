@@ -25,9 +25,24 @@ See **[AGENTS.md](./AGENTS.md)**:
 
 ## Envoyer une newsletter avec Mailjet
 
-Mailjet attend du **HTML**, pas du MJML : il faut d'abord compiler le fichier `.mjml`.
+Deux méthodes : donner directement le MJML à Mailjet (le plus simple), ou compiler soi-même en HTML.
 
-### 1. Compiler le MJML en HTML
+### Méthode recommandée — importer le MJML dans Mailjet
+
+Mailjet compile le MJML lui-même :
+
+1. Dans Mailjet : **Mes templates marketing** → **Créer un nouveau template** → **En le codant en MJML**.
+2. Au choix :
+   - **Importer depuis un fichier** : télécharger le `.mjml` depuis GitHub (bouton **Download raw file**) et l'importer ;
+   - **Coder de zéro** : ouvrir le `.mjml` sur GitHub, cliquer sur **Raw**, tout copier, puis remplacer tout le contenu de l'éditeur MJML de Mailjet par ce code.
+3. Vérifier l'aperçu, enregistrer, puis utiliser ce template pour la campagne.
+4. Passer à **Vérifier avant l'envoi** ci-dessous.
+
+Si un rendu diffère de l'aperçu attendu (Mailjet peut utiliser une version de MJML différente), utiliser la méthode HTML ci-dessous.
+
+### Méthode alternative — compiler en HTML
+
+#### 1. Compiler le MJML en HTML
 
 **Option A — en ligne (rien à installer)**
 
@@ -43,15 +58,14 @@ npx mjml 14-tout-est-inclus/tout-est-inclus.mjml -o tout-est-inclus.html
 
 Puis ouvrir `tout-est-inclus.html` et copier tout son contenu. Ne pas committer ce fichier HTML : la source reste le `.mjml`.
 
-### 2. Coller dans Mailjet
+#### 2. Coller le HTML dans Mailjet
 
 1. Créer la campagne et choisir de coder son propre template en **HTML**.
 2. Coller le HTML compilé dans l'éditeur de code et enregistrer.
-3. Objet de l'email : reprendre le `mj-title` du MJML (= `title` du `.md`).
-4. Texte de pré-en-tête : déjà inclus dans le HTML (`mj-preview`).
 
-### 3. Vérifier avant l'envoi
+### Vérifier avant l'envoi (les deux méthodes)
 
+- **Objet de l'email** : reprendre le `mj-title` du MJML (= `title` du `.md`). Le texte de pré-en-tête est déjà dans le code (`mj-preview`).
 - **Images** : elles doivent être hébergées en ligne. Les images du dossier `assets/` sont servies directement depuis GitHub (dépôt public) :
   `https://raw.githubusercontent.com/AugustinBriolon/ZLAWYER-NEWSLETTERS/main/assets/<fichier>`
   Une image n'est disponible qu'une fois poussée sur `main`. Ne pas renommer ni supprimer une image déjà envoyée, et garder le dépôt public, sinon elle disparaît des emails reçus.
